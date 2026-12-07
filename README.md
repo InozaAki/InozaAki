@@ -20,6 +20,15 @@ I mainly work with Java & Spring Boot, designing REST APIs, Modular Monoliths (S
 
 I enjoy transforming complex ideas into clean, decoupled architectures—because good software, much like time itself, works best when every piece stays in sync without unnecessary chaos.
 
+## 📚 Engineering Shelf
+
+> *"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."*
+
+* **Design Patterns: Elements of Reusable Object-Oriented Software** *(Gang of Four, 1994)*  
+  *Foundational object-oriented patterns for decoupling components, structuring extensible systems, and keeping domain boundaries clean.*
+* **Refactoring: Improving the Design of Existing Code** *(Martin Fowler with Kent Beck, 2018)*  
+  *A practical discipline for transforming legacy and evolving codebases safely and rapidly—keeping software cheap and easy to adapt for future needs.*
+
 ## 🚀 Currently Working On
 
 <div align="left">
