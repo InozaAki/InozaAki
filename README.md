@@ -1,38 +1,37 @@
 <div align="center">
 
-# 𓍢ִ໋🌷͙֒✧˚ Welcome, make yourself comfortable... ༘ ⋆｡˚♡
+# ⏳˚ ༘ ⋆｡˚ Welcome, make yourself comfortable... ✧˚ 🕰️
 
-### *Once you've weathered a storm... you become the storm.*
+### *⏳ "Perfection takes time — and clean boundaries."*
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTY5cGx2NWVhdjMxbW83cnBrangwdDRnbXU5c3JnNWp1bXlvcWdibCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4qdB4dY4xsKWc/giphy.gif" width="400">
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTY5cGx2NWVhdjMxbW83cnBrangwdDRnbXU5c3JnNWp1bXlvcWdibCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4qdB4dY4xsKWc/giphy.gif" width="400" />
 
-## 💜 About Me
+## 💙 About Me
 ```yaml
 name: Axel Espinosa
 role: Backend-focused Full Stack Developer
 focus: Building calm, structured and scalable systems
+architecture: Modular Monoliths (Spring Modulith) & Microservices
 location: Guadalajara, Jalisco, MX
-philosophy: "Slow progress is still progress"
+philosophy: "Slow progress is still progress — every tick counts 🕰️"
 ```
 
-I mainly work with **Java & Spring Boot**, designing REST APIs, modular backends and microservices oriented to real-world use and long-term maintenance.
+I mainly work with Java & Spring Boot, designing REST APIs, Modular Monoliths (Spring Modulith), and microservices oriented to real-world use, strict domain boundaries, and long-term maintenance.
 
-I enjoy transforming complex ideas into clean architectures, focusing on clarity, structure and growth-ready systems.
-
-**When I'm not coding:** Manga 📕 | Photography 📷 | Coffee breaks ☕
-
-<br clear="right"/>
+I enjoy transforming complex ideas into clean, decoupled architectures—because good software, much like time itself, works best when every piece stays in sync without unnecessary chaos.
 
 ## 🚀 Currently Working On
 
 <div align="left">
 
 ```javascript
-const currentProjects = {
-  backend: ["Spring Boot systems", "REST APIs", "Microservices"],
+const currentStatus = {
+  year: 2026,
+  architecture: ["Spring Modulith", "Domain-Driven Boundaries", "Event-Driven Monoliths"],
+  backend: ["Java", "Spring Boot", "REST APIs"],
   integrations: ["PayPal", "Stripe"],
-  focus: ["Modular design", "Scalable architectures"],
-  sideQuests: ["Internal tools", "Personal projects"]
+  securityAndOps: ["Data Privacy", "Containerized Workflows", "AppSec Fundamentals"]
+  sideQuests: ["Internal tools", "Personal projects", "Keeping time on schedule ⏳"]
 };
 ```
 
@@ -84,14 +83,13 @@ const currentProjects = {
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=axelespinoza887@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/843290256890396712)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/axel-antonio-espinosa-espinoza-564035264/)
 
 </div>
 
 <div align="center">
 
-### 🌸 *"The journey of a thousand commits begins with a single line of code."* 🌸
+### ⏳ "Perfection isn't built in a rush—it's modularized, tested, and proven over time." 🌸
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%"/>
 
