@@ -30,7 +30,7 @@ const currentStatus = {
   architecture: ["Spring Modulith", "Domain-Driven Boundaries", "Event-Driven Monoliths"],
   backend: ["Java", "Spring Boot", "REST APIs"],
   integrations: ["PayPal", "Stripe"],
-  securityAndOps: ["Data Privacy", "Containerized Workflows", "AppSec Fundamentals"]
+  securityAndOps: ["Data Privacy", "Containerized Workflows", "AppSec Fundamentals"],
   sideQuests: ["Internal tools", "Personal projects", "Keeping time on schedule ⏳"]
 };
 ```
